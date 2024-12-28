@@ -19,7 +19,7 @@ For these to work correctly, you must create the following **secrets** in the re
 - `AZURE_TENANT_ID`: The ID of your Azure tenant
 - `AZURE_STATIC_WEB_APPS_API_TOKEN`: This is the deployment token that you obtain from the Azure Static Web App
 
-Additionally, the following **variables** need to be set:
+Additionally, the following repo **variables** need to be set:
 
 - `AZURE_BACKEND_NAME`: The name of the App Service resource
 - `AZURE_BACKEND_URL`: The url of the App Service resource
