@@ -19,6 +19,25 @@ This project was designed to be deployed in Azure, following this architecture:
   - `text-embeddings-ada-002`
 - Obtain endpoint and key
 
+### Azure AI Search
+- Create new index to store your documents
+- Obtain endpoint and key
+
+### Azure Storage Account
+- Obtain connection string
+- Create 2 new tables:
+  - `Feedback`
+  - `ChatHistory`
+- Create a new blob container to store the csv files
+
+### Azure App Service
+- Create the following environment variables:
+  - `AZURE_OPENAI_ENDPOINT`
+  - `AZURE_OPENAI_API_KEY`
+  - `AZURE_SEARCH_URI`
+  - `AZURE_SEARCH_KEY`
+  - `AZURE_STORAGE_CONNECTION_STRING`
+
 # CI/CD pipelines
 
 The project comes with 2 pipelines for deploying the code to the cloud using GitHub Actions:
