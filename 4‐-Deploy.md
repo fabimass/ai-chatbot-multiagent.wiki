@@ -19,7 +19,7 @@ This project was designed to be deployed in Azure, following this architecture:
   - `text-embeddings-ada-002`
 - Obtain endpoint and key
 
-### Azure AI Search
+### Azure AI Search (only for RAG agent)
 - Create new index to store your documents
 - Obtain endpoint and key
 
@@ -28,15 +28,27 @@ This project was designed to be deployed in Azure, following this architecture:
 - Create 2 new tables:
   - `Feedback`
   - `ChatHistory`
-- Create a new blob container to store the csv files
+- Create a new blob container to store the csv files (only for CSV agent)
 
 ### Azure App Service
 - Create the following environment variables:
   - `AZURE_OPENAI_ENDPOINT`
   - `AZURE_OPENAI_API_KEY`
-  - `AZURE_SEARCH_URI`
-  - `AZURE_SEARCH_KEY`
   - `AZURE_STORAGE_CONNECTION_STRING`
+  - (only for RAG agent)
+    - `AZURE_SEARCH_URI`
+    - `AZURE_SEARCH_KEY`
+    - `RAG_INDEX`
+  - (only for SQL agent)
+    - `SQL_SERVER`
+    - `SQL_DATABASE`
+    - `SQL_USERNAME` 
+    - `SQL_PASSWORD`
+  - (only for CSV agent)
+    - `CSV_CONTAINER`
+  - (only for API agent)
+    - `API_SPEC_URL`
+    - `API_SPEC_FORMAT`
 
 # CI/CD pipelines
 
