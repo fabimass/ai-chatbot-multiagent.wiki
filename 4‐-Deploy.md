@@ -6,6 +6,11 @@ This project was designed to be deployed in Azure, following this architecture:
 
 # Resource configuration
 
+### Azure OpenAI
+- Deploy the following models: 
+  - `gpt-4o`
+  - `text-embeddings-ada-002`
+- Obtain endpoint and key
 
 # CI/CD pipelines
 
