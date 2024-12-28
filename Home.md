@@ -12,5 +12,5 @@ With this multiagent architecture, the chatbot seamlessly integrates diverse dat
 # Table of content
 
 1. [Run the project locally](https://github.com/fabimass/ai-chatbot-multiagent/wiki/1%E2%80%90-Run-the-project-locally)
-2. [Configure the agents](https://github.com/fabimass/ai-chatbot-multiagent/wiki/1%E2%80%90-Configure-the-agents)
-3. [Deploy](https://github.com/fabimass/ai-chatbot-multiagent/wiki/1%E2%80%90-Deploy)
+2. [Configure the agents](https://github.com/fabimass/ai-chatbot-multiagent/wiki/2%E2%80%90-Configure-the-agents)
+3. [Deploy](https://github.com/fabimass/ai-chatbot-multiagent/wiki/3%E2%80%90-Deploy)
