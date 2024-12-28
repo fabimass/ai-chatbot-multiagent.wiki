@@ -13,6 +13,7 @@ Explore the code, customize the agents, and deploy your own multiagent chatbot t
 
 # Table of content
 
-1. [Run the project locally](https://github.com/fabimass/ai-chatbot-multiagent/wiki/1%E2%80%90-Run-the-project-locally)
-2. [Configure the agents](https://github.com/fabimass/ai-chatbot-multiagent/wiki/2%E2%80%90-Configure-the-agents)
-3. [Deploy](https://github.com/fabimass/ai-chatbot-multiagent/wiki/3%E2%80%90-Deploy)
+1. [Project structure](https://github.com/fabimass/ai-chatbot-multiagent/wiki/1%E2%80%90-Project-structure)
+2. [Run locally](https://github.com/fabimass/ai-chatbot-multiagent/wiki/2%E2%80%90-Run-locally)
+3. [Configure agents](https://github.com/fabimass/ai-chatbot-multiagent/wiki/3%E2%80%90-Configure-agents)
+4. [Deploy](https://github.com/fabimass/ai-chatbot-multiagent/wiki/4%E2%80%90-Deploy)
