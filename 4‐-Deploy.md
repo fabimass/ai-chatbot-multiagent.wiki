@@ -4,6 +4,13 @@ This project was designed to be deployed in Azure, following this architecture:
 
 ![architecture diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/architecture.png)
 
+- Azure OpenAI: used to deploy the LLM model and also the embeddings model used by the RAG agent.
+- Azure AI Search: used as a vector database for the RAG agent, this service allows storing and retrieving embeddings through similarity searches.
+- Azure App Service: used to host the backend.
+- Azure Static Web App: used to host the frontend.
+- Azure Table Storage: used to store the chat history and the feedback provided by users.
+- Azure Blob Storage: used to store the csv files used by the CSV agent.
+
 # Resource configuration
 
 ### Azure OpenAI
