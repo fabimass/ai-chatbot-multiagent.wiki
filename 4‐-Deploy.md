@@ -1,1 +1,1 @@
-dsada
+![architecture diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/architecture.png)
