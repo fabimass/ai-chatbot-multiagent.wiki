@@ -4,6 +4,9 @@ This project was designed to be deployed in Azure, following this architecture:
 
 ![architecture diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/architecture.png)
 
+# Resource configuration
+
+
 # CI/CD pipelines
 
 The project comes with 2 pipelines for deploying the code to the cloud using GitHub Actions:
