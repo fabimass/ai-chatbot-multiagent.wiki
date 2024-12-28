@@ -9,3 +9,8 @@ This is a versatile and intelligent chatbot powered by multiple specialized agen
 
 With this multiagent architecture, the chatbot seamlessly integrates diverse data sources and APIs, making it a powerful tool for information retrieval.
 
+# Table of content
+
+1. Run the project locally
+2. Configure the agents
+3. Deploy
