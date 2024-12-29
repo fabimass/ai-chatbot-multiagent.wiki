@@ -37,11 +37,11 @@ An agent that can answer questions about a SQL database.
 
 At a high level, the agent will:
 
-1. Fetch the available schema from the database (tables, columns and data types)
-2. Generate a query based on the question and information from the schema
-3. Double-check the query for common mistakes and adjust if needed
-4. Execute the query
-5. Formulate a response based on the results
+1. Fetch the available schema from the database (tables, columns and data types).
+2. Generate a query based on the question and information from the schema.
+3. Double-check the query for common mistakes and adjust if needed.
+4. Execute the query.
+5. Formulate a response based on the results.
 
 ![sql agent diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/agent_sql.png)
 
@@ -62,5 +62,28 @@ sql_config = {
 > For this to work you will need to set the following environment variables in the App Service: `SQL_USERNAME`, `SQL_PASSWORD`, `SQL_SERVER`, `SQL_DATABASE` 
 
 # CSV
+An agent that can answer questions about CSV files.
+
+At a high level, the agent will:
+
+1. Fetch an index file that contains a short summary of each csv file available (this file should be constructed manually and is mandatory for the agent to work).
+2. Select which files are relevant for the user question.
+3. Get a small sample of each of the files.
+4. Generate Python code to interact with the data, based on the user question and the extract from the files.
+5. Execute the code.
+6. Formulate a response based on the results.
+
+![csv agent diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/agent_csv.png)
 
 # API
+An agent that can answer questions about a given API.
+
+At a high level, the agent will:
+
+1. Fetch the API specification file (this file should be available via URL, in either JSON or YAML format).
+2. Select which endpoints are relevant for the user question.
+3. Generate Python code to interact with the data, based on the user question and the extract from the files.
+4. Execute the code.
+5. Formulate a response based on the results.
+
+![api agent diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/agent_api.png)
