@@ -10,6 +10,27 @@ At a high level, the agent will:
 
 You will find the configuration for this agent in [backend/config.py](https://github.com/fabimass/ai-chatbot-multiagent/blob/main/backend/config.py)
 
+```python
+rag_config = {
+    "agent_id": "rag",
+    "agent_directive": "You are able to answer questions related to Fabian's final project for his master degree in AI.",
+    "azure_search_endpoint": os.getenv("AZURE_SEARCH_URI"),
+    "azure_search_key": os.getenv("AZURE_SEARCH_KEY"),
+    "index_name": os.getenv("RAG_INDEX"),
+    "embeddings": "openai"
+}
+```
+- `agent_id`: this is a unique identifier for the agent, could it be anything you want, just make sure that you don't have other agent with the same value.
+- `agent_directive`: this tells the agent what it can do, adapt it to your needs.
+- `azure_search_endpoint`, `azure_search_key`: these are needed to connect to the vector store.
+- `index_name`: the index inside the vector store where the documents where stored.
+- `embeddings`: these are the embeddings used to run the similarity search, it should be the same one used when uploading the documents.
+
+> [!NOTE]  
+> For this to work you will need to set the following environment variables in the App Service: `AZURE_SEARCH_URI`, `AZURE_SEARCH_KEY`, `RAG_INDEX` 
+
+> [!TIP]  
+> My RAG agent was designed to use Azure AI Search as vector store, but you could easily adapt it to work with other vector stores by tweaking the `connect` method in [backend/modules/agent_rag.py](https://github.com/fabimass/ai-chatbot-multiagent/blob/main/backend/modules/agent_rag.py)
 
 # SQL agent
 An agent that can answer questions about a SQL database.
