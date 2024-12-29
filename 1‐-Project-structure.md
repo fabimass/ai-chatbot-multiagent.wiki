@@ -1,4 +1,4 @@
-Here I will provide a high-level overview of what you can find in the repo. I will just focus on the most important parts and will leave all the boilerplate out.
+Here I provide a high-level overview of what you can find in the repo (I'm just focusing on the most important parts and leaving all the boilerplate out).
 ```
 root/
 ├── __mocks__/fileMock.js
