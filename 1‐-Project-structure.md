@@ -32,7 +32,5 @@ graph TD;
     supervisor -. &nbsp;6️⃣&nbsp; .-> agent_api;
 	supervisor -. &nbsp;7️⃣&nbsp; .-> summarizer;
     summarizer -- &nbsp;8️⃣&nbsp; --> __end__;
-	classDef default fill:#f2f0ff,line-height:1.2
-	classDef first fill-opacity:0
-	classDef last fill:#bfb6fc
+	
 ```
