@@ -8,6 +8,8 @@ At a high level, the agent will:
 
 ![rag agent diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/agent_rag.png)
 
+You will find the configuration for this agent in 
+
 # SQL agent
 An agent that can answer questions about a SQL database.
 
