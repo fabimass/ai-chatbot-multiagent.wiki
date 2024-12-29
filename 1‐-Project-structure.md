@@ -57,6 +57,15 @@ graph TD;
 	
 ```
 
+1. The supervisor receives the user question
+2. It uses an LLM to infer which agents are the most capable to answer the question, based on their skills.
+3. (Conditional) Pass the question to the RAG agent, which provides an answer based on the ingested pdf and md files.
+4. (Conditional) Pass the question to the SQL agent, which provides an answer after querying the database.
+5. (Conditional) Pass the question to the CSV agent, which provides an answer based on the ingested csv files.
+6. (Conditional) Pass the question to the API agent, which provides an answer after querying the API.
+7. All the answers collected from the agents are passed to the summarizer.
+8. The summarizer uses an LLM to construct a final answer for the user.
+
 # Frontend
 
 The frontend is a React application built leveraging [NextUI](https://nextui.org/) library. It's a pretty simple application that doesn't do much besides sending the user question to the backend.
