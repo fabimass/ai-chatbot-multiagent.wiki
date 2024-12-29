@@ -6,7 +6,7 @@ root/
 │   ├── scripts/ # scripts to push the files to their corresponding stores
 │   └── workflows/ # CI/CD pipelines to deploy the application and to upload the files
 ├── backend/
-│   ├── modules/ # all the components that make the chatbot, here you will find the code for each of the agents
+│   ├── modules/ # here you will find the code for each of the agents and the graph that orchestrates the whole logic
 │   ├── tests/
 │   ├── config.py
 │   └── main.py
