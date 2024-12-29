@@ -1,3 +1,4 @@
+```
 root/
 ├── __mocks__/fileMock.js
 ├── src/
@@ -6,3 +7,4 @@ root/
 │   ├── components/
 │   │   └── icons.tsx
 ├── jest.config.js
+```
