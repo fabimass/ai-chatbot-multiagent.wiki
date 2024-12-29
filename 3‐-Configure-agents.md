@@ -75,6 +75,26 @@ At a high level, the agent will:
 
 ![csv agent diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/agent_csv.png)
 
+You will find the configuration for this agent in [backend/config.py](https://github.com/fabimass/ai-chatbot-multiagent/blob/main/backend/config.py)
+
+```python
+csv_config = {
+    "agent_id": "csv",
+    "agent_directive": "You are able to answer questions related to a collection of CSV files, which contains data from DC and Marvel characters.",
+    "connection_string": os.getenv("AZURE_STORAGE_CONNECTION_STRING"),
+    "container_name": os.getenv("CSV_CONTAINER"),
+    "index_file_name": "index.csv"
+}
+```
+- `agent_id`: this is a unique identifier for the agent, could it be anything you want, just make sure that you don't have other agent with the same value.
+- `agent_directive`: this tells the agent what it can do, adapt it to your needs.
+- `connection_string`: needed to connect to the storage account.
+- `container_name`: the blob container inside the storage account where the documents where stored.
+- `index_file_name`: the name of the index file that contains information about the uploaded files.
+
+> [!NOTE]  
+> For this to work you will need to set the following environment variables in the App Service: `AZURE_STORAGE_CONNECTION_STRING`, `CSV_CONTAINER`
+
 # API
 An agent that can answer questions about a given API.
 
