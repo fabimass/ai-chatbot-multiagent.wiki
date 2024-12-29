@@ -6,10 +6,14 @@ root/
 │   ├── scripts/ # scripts to push the files to their corresponding stores
 │   └── workflows/ # CI/CD pipelines to deploy the application and to upload the files
 ├── backend/
-│   ├── modules/ # here you will find the code for each of the agents and the graph that orchestrates everything
-│   ├── tests/
-│   ├── config.py
-│   └── main.py
+│   ├── modules/ # here you will find all the components that make the backend
+│   │   ├── agent_*.py # the code for each of the agents
+│   │   ├── supervisor.py # the one who receives the user question and picks which agents to use
+│   │   ├── summarizer.py # the one who provides a final answer to the user
+│   │   └── graph.py # this is the graph that orchestrates the interaction between all the components
+│   ├── tests/ # unit tests for the backend
+│   ├── config.py # holds the configuration for each of the agents
+│   └── main.py # entry point for the backend, all the endpoints are defined here
 ├── jest.config.js
 ```
 
