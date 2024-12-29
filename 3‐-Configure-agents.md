@@ -61,7 +61,7 @@ sql_config = {
 > [!NOTE]  
 > For this to work you will need to set the following environment variables in the App Service: `SQL_USERNAME`, `SQL_PASSWORD`, `SQL_SERVER`, `SQL_DATABASE` 
 
-# CSV
+# CSV agent
 An agent that can answer questions about CSV files.
 
 At a high level, the agent will:
@@ -95,7 +95,7 @@ csv_config = {
 > [!NOTE]  
 > For this to work you will need to set the following environment variables in the App Service: `AZURE_STORAGE_CONNECTION_STRING`, `CSV_CONTAINER`
 
-# API
+# API agent
 An agent that can answer questions about a given API.
 
 At a high level, the agent will:
@@ -107,3 +107,26 @@ At a high level, the agent will:
 5. Formulate a response based on the results.
 
 ![api agent diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/agent_api.png)
+
+You will find the configuration for this agent in [backend/config.py](https://github.com/fabimass/ai-chatbot-multiagent/blob/main/backend/config.py)
+
+```python
+api_config = {
+    "agent_id": "api",
+    "agent_directive": "You are able to answer questions related to GitHub repositories and users.",
+    "spec_url": os.getenv("API_SPEC_URL"),
+    "spec_format": os.getenv("API_SPEC_FORMAT"),
+    "endpoint_filter": ["/users/{username}"]
+}
+```
+- `agent_id`: this is a unique identifier for the agent, could it be anything you want, just make sure that you don't have other agent with the same value.
+- `agent_directive`: this tells the agent what it can do, adapt it to your needs.
+- `spec_url`: needed to fetch the API specification.
+- `spec_format`: either yaml or json.
+- `endpoint_filter`: a list that you can use to restrict the agent to only focus in some endpoints, provide an empty list if you want to use all the endpoints.
+
+> [!NOTE]  
+> For this to work you will need to set the following environment variables in the App Service: `API_SPEC_URL`, `API_SPEC_FORMAT`
+
+> [!TIP]  
+> If you need to authenticate your agent against the API, implement the code to get a token in the `get_token` method in [backend/modules/agent_api.py](https://github.com/fabimass/ai-chatbot-multiagent/blob/main/backend/modules/agent_api.py). The returned value should be the obtained token for the chain to work.
