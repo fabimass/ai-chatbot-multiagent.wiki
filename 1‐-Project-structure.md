@@ -1,9 +1,9 @@
 Here I provide a high-level overview of what you can find in the repo (I'm just focusing on the most important parts and leaving all the boilerplate out):
 
-```javascript
+```python
 root/
 ├── .github/
-│   ├── scripts/ -> //These are scripts used by the pipelines to push the knowledge_base files to their corresponding stores
+│   ├── scripts/ # These are scripts used by the pipelines to push the knowledge_base files to their corresponding stores
 │   ├── workflows/ ->
 ├── src/
 │   ├── assets/
