@@ -30,7 +30,7 @@ rag_config = {
 > For this to work you will need to set the following environment variables in the App Service: `AZURE_SEARCH_URI`, `AZURE_SEARCH_KEY`, `RAG_INDEX` 
 
 > [!TIP]  
-> My RAG agent was designed to use Azure AI Search as vector store, but you could easily adapt it to work with other vector stores by tweaking the `connect` method in [backend/modules/agent_rag.py](https://github.com/fabimass/ai-chatbot-multiagent/blob/main/backend/modules/agent_rag.py)
+> My RAG agent was designed to use Azure AI Search as vector store and OpenAI embeddings, but you could easily adapt it to work with other options by tweaking the `connect` method in [backend/modules/agent_rag.py](https://github.com/fabimass/ai-chatbot-multiagent/blob/main/backend/modules/agent_rag.py)
 
 # SQL agent
 An agent that can answer questions about a SQL database.
@@ -44,6 +44,22 @@ At a high level, the agent will:
 5. Formulate a response based on the results
 
 ![sql agent diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/agent_sql.png)
+
+You will find the configuration for this agent in [backend/config.py](https://github.com/fabimass/ai-chatbot-multiagent/blob/main/backend/config.py)
+
+```python
+sql_config = {
+    "agent_id": "sql",
+    "agent_directive": "You are able to answer questions related to AdventureWorks database, which contains sample data for e-commerce scenarios, showcasing sales and product management.",
+    "connection_string": f"mssql+pyodbc://{os.getenv('SQL_USERNAME')}:{os.getenv('SQL_PASSWORD')}@{os.getenv('SQL_SERVER')}:1433/{os.getenv('SQL_DATABASE')}?driver=ODBC+Driver+18+for+SQL+Server"
+}
+```
+- `agent_id`: this is a unique identifier for the agent, could it be anything you want, just make sure that you don't have other agent with the same value.
+- `agent_directive`: this tells the agent what it can do, adapt it to your needs.
+- `connection_string`: this is needed to connect to the database.
+
+> [!NOTE]  
+> For this to work you will need to set the following environment variables in the App Service: `SQL_USERNAME`, `SQL_PASSWORD`, `SQL_SERVER`, `SQL_DATABASE` 
 
 # CSV
 
