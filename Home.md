@@ -18,3 +18,4 @@ Explore the code, customize the agents, and deploy your own multiagent chatbot t
 3. [Configure agents](https://github.com/fabimass/ai-chatbot-multiagent/wiki/3%E2%80%90-Configure-agents)
 4. [Ingest data](https://github.com/fabimass/ai-chatbot-multiagent/wiki/4%E2%80%90-Ingest-data)
 5. [Deploy](https://github.com/fabimass/ai-chatbot-multiagent/wiki/5%E2%80%90-Deploy)
+6. [Use the chatbot](https://github.com/fabimass/ai-chatbot-multiagent/wiki/6%E2%80%90-Use-the-chatbot)
