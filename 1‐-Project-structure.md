@@ -39,10 +39,10 @@ graph TD;
 	supervisor(supervisor 2️⃣)
 	agent_rag(RAG agent)
 	agent_sql(SQL agent)
-    agent_csv(CSV agent)
+        agent_csv(CSV agent)
 	agent_api(API agent)
 	summarizer(summarizer)
-    __end__([<p>__end__</p>]):::last
+        __end__([<p>__end__</p>]):::last
 	__start__ -- &nbsp;1️⃣&nbsp; --> supervisor;
 	agent_rag --> supervisor;
 	agent_sql --> supervisor;
@@ -50,10 +50,10 @@ graph TD;
 	agent_api --> supervisor;
 	supervisor -. &nbsp;3️⃣&nbsp; .-> agent_rag;
 	supervisor -. &nbsp;4️⃣&nbsp; .-> agent_sql;
-    supervisor -. &nbsp;5️⃣&nbsp; .-> agent_csv;
-    supervisor -. &nbsp;6️⃣&nbsp; .-> agent_api;
-	supervisor -. &nbsp;7️⃣&nbsp; .-> summarizer;
-    summarizer -- &nbsp;8️⃣&nbsp; --> __end__;
+        supervisor -. &nbsp;5️⃣&nbsp; .-> agent_csv;
+        supervisor -. &nbsp;6️⃣&nbsp; .-> agent_api;
+	supervisor -- &nbsp;7️⃣&nbsp; --> summarizer;
+        summarizer -- &nbsp;8️⃣&nbsp; --> __end__;
 	
 ```
 
