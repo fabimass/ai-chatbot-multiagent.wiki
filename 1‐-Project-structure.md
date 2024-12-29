@@ -3,7 +3,7 @@ Here I provide a high-level overview of what you can find in the repo (I'm just 
 ```python
 root/
 ├── .github/
-│   ├── scripts/ # scripts to push the files to their corresponding stores
+│   ├── scripts/ #-> scripts to push the files to their corresponding stores
 │   ├── workflows/ ->
 ├── src/
 │   ├── assets/
