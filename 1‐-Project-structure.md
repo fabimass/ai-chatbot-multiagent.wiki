@@ -14,18 +14,24 @@ root/
 ```mermaid
 graph TD;
 	__start__([<p>__start__</p>]):::first
-	detector_node(detector_node)
-	orchestrator_node(orchestrator_node)
-	agent_1(agent_1)
-	agent_2(agent_2)
-	llm_node([llm_node]):::last
-	__start__ --> detector_node;
-	agent_1 --> orchestrator_node;
-	agent_2 --> orchestrator_node;
-	detector_node --> orchestrator_node;
-	orchestrator_node -. &nbsp;fabian&nbsp; .-> agent_1;
-	orchestrator_node -. &nbsp;mock&nbsp; .-> agent_2;
-	orchestrator_node -. &nbsp;llm&nbsp; .-> llm_node;
+	supervisor(supervisor 2️⃣)
+	agent_rag(RAG agent)
+	agent_sql(SQL agent)
+    agent_csv(CSV agent)
+	agent_api(API agent)
+	summarizer(summarizer)
+    __end__([<p>__end__</p>]):::last
+	__start__ -- &nbsp;1️⃣&nbsp; --> supervisor;
+	agent_rag --> supervisor;
+	agent_sql --> supervisor;
+	agent_csv --> supervisor;
+	agent_api --> supervisor;
+	supervisor -. &nbsp;3️⃣&nbsp; .-> agent_rag;
+	supervisor -. &nbsp;4️⃣&nbsp; .-> agent_sql;
+    supervisor -. &nbsp;5️⃣&nbsp; .-> agent_csv;
+    supervisor -. &nbsp;6️⃣&nbsp; .-> agent_api;
+	supervisor -. &nbsp;7️⃣&nbsp; .-> summarizer;
+    summarizer -- &nbsp;8️⃣&nbsp; --> __end__;
 	classDef default fill:#f2f0ff,line-height:1.2
 	classDef first fill-opacity:0
 	classDef last fill:#bfb6fc
