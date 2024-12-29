@@ -3,8 +3,8 @@ Here I provide a high-level overview of what you can find in the repo (I'm just 
 ```python
 root/
 ├── .github/
-│   ├── scripts/ #-> scripts to push the files to their corresponding stores
-│   ├── workflows/ ->
+│   ├── scripts/ # scripts to push the files to their corresponding stores
+│   ├── workflows/ # CI/CD pipelines to deploy the application and to upload the files
 ├── src/
 │   ├── assets/
 │   │   └── logo-fiuba.png
