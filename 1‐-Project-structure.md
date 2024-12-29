@@ -12,7 +12,6 @@ root/
 # Backend
 
 ```mermaid
-%%{init: {'flowchart': {'curve': 'linear'}}}%%
 graph TD;
 	__start__([<p>__start__</p>]):::first
 	detector_node(detector_node)
