@@ -6,7 +6,7 @@ root/
 │   ├── scripts/ # scripts to push the files to their corresponding stores
 │   └── workflows/ # CI/CD pipelines to deploy the application and to upload the files
 ├── backend/
-│   ├── modules/ # here you will find all the components that make the backend
+│   ├── modules/
 │   │   ├── agent_*.py # the code for each of the agents
 │   │   ├── supervisor.py # the one who receives the user question and picks which agents to use
 │   │   ├── summarizer.py # the one who provides a final answer to the user
@@ -14,7 +14,15 @@ root/
 │   ├── tests/ # unit tests for the backend
 │   ├── config.py # holds the configuration for each of the agents
 │   └── main.py # entry point for the backend, all the endpoints are defined here
-├── jest.config.js
+├── docs/ # some notebooks that I used for experimentation
+├── frontend/
+│   └── src/
+│       ├── components/ # all the components used in the frontend
+│       └── pages/
+│           └── index.tsx # this is the main page, the logic to send the messages to the backend is here
+└── knowledge_base/
+    ├── csv/
+    └── rag/
 ```
 
 # Backend
