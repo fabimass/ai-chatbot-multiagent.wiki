@@ -4,12 +4,12 @@ Here I provide a high-level overview of what you can find in the repo (I'm just 
 root/
 ├── .github/
 │   ├── scripts/ # scripts to push the files to their corresponding stores
-│   ├── workflows/ # CI/CD pipelines to deploy the application and to upload the files
-├── src/
-│   ├── assets/
-│   │   └── logo-fiuba.png
-│   ├── components/
-│   │   └── icons.tsx
+│   └── workflows/ # CI/CD pipelines to deploy the application and to upload the files
+├── backend/
+│   ├── modules/ # all the components that make the chatbot, here you will find the code for each of the agents
+│   ├── tests/
+│   ├── config.py
+│   └── main.py
 ├── jest.config.js
 ```
 
