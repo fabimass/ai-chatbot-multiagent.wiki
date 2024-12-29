@@ -21,11 +21,17 @@ root/
 │       └── pages/
 │           └── index.tsx # this is the main page, the logic to send the messages to the backend is here
 └── knowledge_base/
-    ├── csv/
-    └── rag/
+    ├── csv/ # here you would store the csv files that form the knowledge for the csv agent
+    └── rag/ # here you would store the pdf and md files that form the knowledge for the rag agent
 ```
 
 # Backend
+
+The backend is made of a collection of endpoints built using [FastAPI](https://fastapi.tiangolo.com/). As soon as you have it running, you will access the API definition in `<your-backend-url>/docs`.
+
+The most important endpoint is the `api/ask`. This is the one who calls the graph and starts all the magic! (the rest of the endpoints are there to extend the functionalities of the chatbot, allowing it to handle chat history and to receive feedback, but do not play a part in the generative process)
+
+The following chart aims to explain what happens under-the-hood when the chatbot receives a question: 
 
 ```mermaid
 graph TD;
@@ -52,3 +58,5 @@ graph TD;
 ```
 
 # Frontend
+
+The frontend is a React application built leveraging [NextUI](https://nextui.org/) library. It's a pretty simple application that doesn't do much besides sending the user question to the backend.
