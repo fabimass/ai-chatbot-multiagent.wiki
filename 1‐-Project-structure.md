@@ -3,7 +3,7 @@ Here I provide a high-level overview of what you can find in the repo (I'm just 
 ```javascript
 root/
 ├── .github/
-│   ├── scripts/ -> These are scripts used by the pipelines to push the knowledge_base files to their corresponding stores
+│   ├── scripts/ -> //These are scripts used by the pipelines to push the knowledge_base files to their corresponding stores
 │   ├── workflows/ ->
 ├── src/
 │   ├── assets/
