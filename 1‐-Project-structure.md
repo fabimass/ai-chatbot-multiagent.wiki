@@ -1,6 +1,6 @@
 Here I provide a high-level overview of what you can find in the repo (I'm just focusing on the most important parts and leaving all the boilerplate out):
 
-```arduino
+```python
 root/
 ├── .github/
 │   ├── scripts/
