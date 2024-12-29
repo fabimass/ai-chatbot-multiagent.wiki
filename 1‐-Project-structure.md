@@ -6,7 +6,7 @@ root/
 │   ├── scripts/ # scripts to push the files to their corresponding stores
 │   └── workflows/ # CI/CD pipelines to deploy the application and to upload the files
 ├── backend/
-│   ├── modules/ # here you will find the code for each of the agents and the graph that orchestrates the whole logic
+│   ├── modules/ # here you will find the code for each of the agents and the graph that orchestrates everything
 │   ├── tests/
 │   ├── config.py
 │   └── main.py
