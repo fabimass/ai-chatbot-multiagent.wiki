@@ -106,4 +106,4 @@ At a high level, the agent will:
 4. Execute the code.
 5. Formulate a response based on the results.
 
-![api agent diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/agent_csv.png)
+![api agent diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/agent_api.png)
