@@ -14,4 +14,4 @@ In the upper right corner you will see a health check for all of the agents:
 
 You can use the thumbs-up or thumbs-down buttons to indicate whether you liked an answer or not:
 
-![chatbot image](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/chatbot_3.png)  
+![chatbot image](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/chatbot_4.png)  
