@@ -3,8 +3,8 @@ Here I provide a high-level overview of what you can find in the repo (I'm just 
 ```python
 root/
 ├── .github/
-│   ├── scripts/
-│   ├── workflows/
+│   ├── scripts/ ->
+│   ├── workflows/ ->
 ├── src/
 │   ├── assets/
 │   │   └── logo-fiuba.png
