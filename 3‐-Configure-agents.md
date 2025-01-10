@@ -70,8 +70,9 @@ At a high level, the agent will:
 2. Select which files are relevant for the user question.
 3. Get a small sample of each of the files.
 4. Generate Python code to interact with the data, based on the user question and the extract from the files.
-5. Execute the code.
-6. Formulate a response based on the results.
+5. Double-check the code for common mistakes and adjust if needed.
+6. Execute the code.
+7. Formulate a response based on the results.
 
 ![csv agent diagram](https://raw.githubusercontent.com/fabimass/ai-chatbot-multiagent/refs/heads/main/docs/images/agent_csv.png)
 
