@@ -44,17 +44,19 @@ The document ingestion process is automatically triggered whenever an update occ
 For the pipeline to work correctly, you must create the following **secrets** in the repository:
 
 - `AZURE_STORAGE_CONNECTION_STRING`
+- `AZURE_OPENAI_API_KEY`
+- `AZURE_OPENAI_ENDPOINT`
 
 Additionally, the following **variables** need to be set:
 
 - `CSV_CONTAINER`
 
 ### Required index file
-The CSV agent relies on an index file to work properly. Make sure to create this file where you list all the files that you are uploading and a summary of their content. You can use [this index](https://github.com/fabimass/ai-chatbot-multiagent/blob/main/knowledge-base/csv/index.csv) as example.
+The CSV agent relies on an index file to work properly. This file lists all the uploaded files along with a summary of their content.
+The pipeline will automatically create one for you using an LLM model, but you can manually provide it if you prefer to do so.
 
 > [!IMPORTANT]  
 > - **Trigger**: The ingestion process is triggered automatically whenever a change is detected in the `knowledge-base/csv` folder.
 > - **Container existance**: There is no need to manually create the blob container, as it's gonna be automatically created by the pipeline if it doesn't exist.
 > - **Persistence**: Any document not currently in the `knowledge-base/csv` folder will be removed from the container during the purge step.
 > - **Supported formats**: Ensure that only CSV files are added to the folder, as other formats are not supported by the pipeline.
-> - **Index file**: Ensure that you add an index file, as the agent won't work without it.
